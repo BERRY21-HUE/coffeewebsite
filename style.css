@@ -31,6 +31,10 @@
     font-family: var(--font-family-1);
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 header {
     background: var(--primary-color);
     width: 100%;

@@ -1,6 +1,7 @@
 const navMenu = document.getElementById("nav-menu");
 const closeBtn = document.getElementById("close-btn");
 const toggleBtn = document.getElementById("toggle-btn");
+const navList = document.querySelectorAll(".nav-list");
 
 if (toggleBtn) {
     toggleBtn.addEventListener("click", () => {
@@ -13,6 +14,12 @@ if (closeBtn) {
         navMenu.classList.remove("show-menu")
     })
 }
+
+navList.forEach(list => {
+    list.addEventListener("click", () => {
+        navMenu.classList.remove("show-menu")
+    })
+})
 
 const swiper = new Swiper('.slider-wrapper', {
     loop: true, 
